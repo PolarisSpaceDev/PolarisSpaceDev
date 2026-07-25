@@ -61,5 +61,6 @@ Experience:
  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/androidstudio/androidstudio-original.svg" style="width:5dvw"/>
  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/unity/unity-original.svg" style="width:5dvw"/>
  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/godot/godot-original.svg" style="width:5dvw"/>
+ <img src="https://devicon-website.vercel.app/api/gimp/original.svg" style="width:5dvw"></img>
 </p>
 
