@@ -17,11 +17,11 @@ Hobbies:
  "Cross Country"
  "Track & Field"
  "Programming"
- "Reading"
 }
 
 Education:
 {
+ "High school student"
  "Self-taught programmer"
 }
 
@@ -32,14 +32,14 @@ Experience:
 
  "App Development"
    Flutter w/DART: Dec 2024 - Aug 2025
-   React Native w/TypeScript: Sep 2025 - PRESENT
+   React Native w/TypeScript: Sep 2025 - January 2026
 
  "Game Development"
    Unity w/C#: Sept 2025 - Feb 2026
    Godot w/GDScript: Feb 2026 - PRESENT
 
   "Isolated"
-   Java: Sept 2025 - PRESENT
+   Java: Sept 2025 - June 2026
 }
 ```
 
