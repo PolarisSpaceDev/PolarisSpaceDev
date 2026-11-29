@@ -63,7 +63,7 @@ nav ul li a {
 }
 
 .banner {
-  background-image: url("/docs/assets/images/ArtemisIIImage.jpg");
+  background-image: url("../assets/images/ArtemisIIImage.jpg");
   background-repeat: no-repeat;
   background-position: center;
   display: flex;
