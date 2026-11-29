@@ -1,0 +1,190 @@
+:root {
+  --fontColor: #fff;
+  --h2FontSize: 2em;
+  --navBgColor: #222;
+}
+
+* {
+  margin: 0px;
+  padding: 0px;
+}
+
+h1 {
+  text-align: center;
+}
+
+h2 {
+  font-size: var(--h2FontSize);
+  text-align: center;
+}
+
+main {
+  margin-top: 50px;
+}
+
+nav {
+  background-color: var(--navBgColor);
+  display: flex;
+  flex-direction: column;
+  height: 50px;
+  justify-content: center;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 999;
+}
+
+nav span {
+  color: var(--fontColor);
+  display: block;
+  list-style-type: none;
+  padding: 25px;
+}
+
+nav span a {
+  color: var(--fontColor);
+  text-decoration: none;
+}
+
+nav ul {
+  display: flex;
+  flex-direction: row;
+}
+
+nav ul li {
+  display: block;
+  list-style-type: none;
+  padding: 25px;
+}
+
+nav ul li a {
+  color: var(--fontColor);
+  text-decoration: none;
+}
+
+.banner {
+  background-image: url("/docs/assets/images/ArtemisIIImage.jpg");
+  background-repeat: no-repeat;
+  background-position: center;
+  display: flex;
+  flex-direction: column;
+  height: 100dvh;
+  justify-content: center;
+  object-fit: cover;
+}
+
+.banner h1 {
+  color: var(--fontColor);
+  font-size: 2.5em;
+  margin: 5%;
+  transform: translateY(-100%);
+}
+
+.banner p {
+  color: var(--fontColor);
+  font-size: 1.5em;
+  text-align: center;
+  transform: translateY(-100%);
+}
+
+.featuredSection {
+  display: grid;
+  gap: 5px;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  grid-template-rows: auto auto;
+  padding-bottom: 20%;
+  transform: translateX(5%);
+  width: 90dvw;
+}
+
+.featuredSection img {
+  height: 100%;
+  object-fit: cover;
+  width: 100%;
+}
+
+.featuredSection .topRow {
+  grid-column: 1/-1;
+  max-height: 400px;
+  object-position: top;
+}
+
+#CloseButton {
+  display: none;
+}
+
+#CloseButton span {
+  color: white;
+  cursor: pointer;
+  font-size: 30px;
+}
+
+#FeaturedProjects {
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+}
+
+#Hamburger {
+  display: none;
+  margin: 6px;
+  position: fixed;
+  right: 0;
+  top: 0;
+}
+
+#Hamburger div {
+  background-color: white;
+  height: 4px;
+  margin: 6px 0;
+  width: 30px;
+}
+
+@media (width < 800px) {
+  main {
+    margin-top: 0px;
+  }
+  nav {
+    display: none;
+    height: 100%;
+    justify-content: start;
+    position: absolute fixed;
+    right: 0;
+    width: 45dvw;
+  }
+
+  nav ul span {
+    font-size: 20px;
+    text-align: center;
+  }
+
+  nav ul {
+    display: flex;
+    flex-direction: column;
+  }
+
+  nav ul li {
+    font-size: 20px;
+    text-align: center;
+  }
+
+  nav ul li :hover {
+    background-color: #333;
+  }
+
+  .banner {
+    height: 25dvh;
+  }
+
+  .featuredSection .topRow {
+    height: 200px;
+  }
+
+  #CloseButton {
+    display: block;
+  }
+
+  #Hamburger {
+    display: block;
+  }
+}
